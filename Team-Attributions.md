@@ -4,6 +4,6 @@
 * 3/21/24 
 
 ## Team roles (dynamic)
-* Logan --> basic form outline 
-* Janna --> Team attributes, Team members (WIKI / Milestones)
-* Aditya --> User Story Card (README)
+* Logan --> Code, CSS
+* Janna --> Team attributes, Team members (WIKI / Milestones / README)
+* Aditya --> Database
